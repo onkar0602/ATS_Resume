@@ -1,6 +1,16 @@
+# Virtual environment
 .venv/
+
+# Python cache
 __pycache__/
-.env
 *.pyc
+
+# Environment variables
+.env
+
+# Archives / large files
 *.zip
-resumes.zip
+
+# Resume data (IMPORTANT for your project)
+resumes/
+*.pdf
